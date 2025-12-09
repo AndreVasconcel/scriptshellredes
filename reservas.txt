@@ -1,0 +1,1 @@
+Ubuntu,mac:teste:seila,192.168.0.69
